@@ -4,3 +4,4 @@
 .card.with-image{background-size:cover;background-position:center}.card.with-image h3,.card.with-image small,.card.with-image p{position:relative;text-shadow:0 1px 5px #0009}.card.with-image small{color:#d8e1ff}
 /* Updated 2026-12-14. README and draggable companion. */
 #pet-image{touch-action:none;user-select:none;cursor:grab}#pet-image:active{cursor:grabbing}.readme{max-width:100%;overflow-wrap:anywhere}.readme img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px}.readme pre{overflow:auto;background:var(--panel);padding:20px;border-radius:8px}.readme li{line-height:1.9;color:var(--muted)}.readme h1{font-size:clamp(36px,5vw,64px)}.readme h2,.readme h3,.readme h4{margin-top:45px}.readme a{color:var(--accent)}
+.readme h1{text-align:center;font-size:clamp(40px,6vw,72px);line-height:1.2;letter-spacing:-.03em;margin:55px auto}
